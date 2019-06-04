@@ -1,4 +1,4 @@
-# Api API documentation
+# Harbormaster API documentation
 ---
 ## /system/health/alive
 ### GET /system/health/alive
